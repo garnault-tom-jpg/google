@@ -1,0 +1,83 @@
+style.css
+body {
+        font-family: Arial, sans-serif;
+        background-color: #f1f5f7;
+        margin: 0;
+        padding: 0;
+    }
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 10px 20px;
+    nav-left: auto;
+    nav-right: auto;
+    justify-content:space-between;
+    }
+    .left-nav {
+    display: flex;
+    gap: 15px;
+    }
+    .right-nav {
+    display: flex;        
+    gap: 15px;
+    }
+.google {
+            background: url(https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png) no-repeat;
+            width: 272px;
+            height: 92px;
+            margin: 20px auto;
+            margin-top: 250px;
+        }
+        .search {
+            width: 500px;
+            margin: 20px auto;
+            border-radius: 25px;
+        }
+        .search input {
+            width: 100%;
+            padding: 10px;
+            font-size: 18px;
+                border: 1px solid #ccc;
+                border-radius: 25px;
+        }
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .buttons button {
+            margin: 0 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 10px;
+            background-color: #f8f9fa;
+            border: 1px solid transparent;
+            color: #000000;
+        }
+        a.MV3Tnb {
+            color: #000000;
+            text-decoration: none;
+            font-size: 14px;
+            margin: 0 10px;
+            margin-top: 15px;
+        }
+        footer {
+            background-color: #f1f5f7;
+            padding: 10px 10px;
+            bottom: 0;
+            position: fixed;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+    footer a {
+        flex: 1 1 auto;
+        text-align: center;
+        min-width: 80px;
+        color: #1f2937;
+        text-decoration: none;
+        font-size: 15px;
+    }
